@@ -86,6 +86,15 @@ The script:
 - No secrets are currently checked in (verified via searches for common tokens).
 - If you add Mongo/JWT, keep credentials in environment variables.
 
+## Screenshots
+| Login Screen | Chat Running Screen |
+| --- | --- |
+| ![Login Screen](./frontend/Screenshots/login%20screen.png) | ![Chat Running Screen](./frontend/Screenshots/running%20screen.jpeg) |
+
+| App Preview |
+| --- |
+| ![App Preview](./frontend/Screenshots/image.png) |
+
 ## License
 MIT License. See LICENSE for details.
 
